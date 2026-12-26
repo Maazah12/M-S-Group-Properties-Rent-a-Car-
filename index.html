@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>M S Group | Real Estate &amp; Rent a Car</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/features.css" />
+  </head>
+  <body>
+    <header>
+      <div class="w">
+        <a class="lg" href="#home"
+          ><i></i><span>M S<b>GROUP</b></span></a
+        ><button
+          class="bg"
+          aria-label="Menu"
+          onclick="document.querySelector('nav').classList.toggle('open')"
+        >
+          ☰
+        </button>
+        <nav id="nav">
+          <a href="#home">Home</a><a href="#about">About Us</a
+          ><a href="#services">Services</a><a href="#gallery">Gallery</a
+          ><a href="#properties">Properties</a><a href="#team">Team</a
+          ><a href="#contact">Contact</a
+          ><a href="#rent-a-car" id="rl">Rent a Car</a>
+        </nav>
+        <button
+          class="th"
+          onclick="toggleTheme()"
+          aria-label="Toggle light and dark theme"
+        >
+          ◐
+        </button>
+      </div>
+    </header>
+
+    <div id="pg-home">
+      <div class="hero" id="home">
+        <div class="sl on">
+          <img data-i="tower" alt="" />
+          <div>
+            <h1>Find Your Dream Property</h1>
+            <p>
+              Apartments, villas, shops, offices and plots, all in one place.
+            </p>
+            <a class="btn wh" href="#properties">View Properties</a>
+          </div>
+        </div>
+        <div class="sl">
+          <img data-i="villa" alt="" />
+          <div>
+            <h1>Homes Built for Living</h1>
+            <p>Buy, sell or rent with a team you can trust.</p>
+            <a class="btn wh" href="#contact">Talk to Us</a>
+          </div>
+        </div>
+        <div class="sl">
+          <img data-i="corolla" alt="" />
+          <div>
+            <h1>Rent a Car with Ease</h1>
+            <p>Sedans, SUVs and pickups, ready when you are.</p>
+            <a class="btn wh" href="#rent-a-car">Browse Cars</a>
+          </div>
+        </div>
+        <button
+          class="ar"
+          style="left: 0"
+          aria-label="Previous"
+          onclick="slide(-1)"
+        >
+          ‹</button
+        ><button
+          class="ar"
+          style="right: 0"
+          aria-label="Next"
+          onclick="slide(1)"
+        >
+          ›
+        </button>
+        <div class="dots"></div>
+      </div>
+
+      <section id="about" class="right">
+        <div class="w">
+          <h2>About Us</h2>
+          <p class="sub">Property and mobility under one roof</p>
+          <div class="two">
+            <div>
+              <h3>Welcome to M S Group</h3>
+              <p>
+                We help families and businesses find the right property, whether
+                you want to buy, sell or rent. Our team handles viewings,
+                paperwork and negotiation so you can decide with confidence.
+              </p>
+              <p>
+                Need to get around? Our rent a car service offers a well-kept
+                fleet with clear daily rates and quick booking, for a day, a
+                week or longer.
+              </p>
+              <a class="btn" href="#contact">Read More</a>
+            </div>
+            <img data-i="apt" alt="Apartment building" />
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="alt">
+        <div class="w">
+          <h2>Services</h2>
+          <p class="sub">What we do for you</p>
+          <div class="two">
+            <div>
+              <h3>Buy &amp; Sell Properties</h3>
+              <p>
+                Whether it is an apartment, house, shop, office or plot, we help
+                you value it, find the right match, arrange viewings, negotiate
+                the price and complete the paperwork.
+              </p>
+              <h3>Property Rentals</h3>
+              <p>
+                Homes and commercial spaces on rent. We shortlist options that
+                suit your budget, show them to you and handle the rental
+                agreement.
+              </p>
+              <h3>Rent a Car</h3>
+              <p>
+                Sedans, SUVs, pickups and hatchbacks on daily or weekly rates,
+                self drive or with a driver.
+              </p>
+              <a class="btn" href="#contact">Talk to Us</a>
+            </div>
+            <div class="svg3">
+              <div class="sv"><img data-i="villa" alt="" /><span>Buy &amp; Sell Properties</span></div>
+              <div class="sv"><img data-i="shop" alt="" /><span>Property Rentals</span></div>
+              <a class="sv" href="#rent-a-car"><img data-i="civic" alt="" /><span>Rent a Car</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <div class="w">
+          <h2>Gallery</h2>
+          <p class="sub">A look at our recent listings</p>
+          <div class="deck" id="gal"></div>
+        </div>
+      </section>
+
+      <section id="properties" class="alt">
+        <div class="w">
+          <h2>Properties</h2>
+          <p class="sub">Find your next home or workspace</p>
+          <div class="tabs" id="ptabs"></div>
+          <div class="deck" id="plist"></div>
+        </div>
+      </section>
+
+      <section id="team">
+        <div class="w">
+          <h2>Our Team</h2>
+          <p class="sub">The people behind M S Group</p>
+          <div class="g3">
+            <div class="tm">
+              <div class="fr">
+                <img data-i="teamhead" alt="Head of the company" />
+              </div>
+              <h4>Maaz Ahmed</h4>
+              <span>Founder &amp; CEO</span>
+            </div>
+            <div class="tm">
+              <div class="fr">
+                <img data-i="teamsales" alt="Head of Sales" />
+              </div>
+              <h4>Sara Khan</h4>
+              <span>Head of Sales</span>
+            </div>
+            <div class="tm">
+              <div class="fr"><img data-i="teamassist" alt="Assistant" /></div>
+              <h4>Muhammad Abdullah</h4>
+              <span>Assistant</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="alt">
+        <div class="w">
+          <h2>Contact Us</h2>
+          <p class="sub">
+            Questions about a property or a booking? Send us a message.
+          </p>
+          <div class="ct">
+            <div>
+              <div class="ci">
+                <i>⌖</i>
+                <div><b>Address</b><span>Your office address, City</span></div>
+              </div>
+              <div class="ci">
+                <i>✉</i>
+                <div><b>Email</b><span>info@yourcompany.com</span></div>
+              </div>
+              <div class="ci">
+                <i>✆</i>
+                <div><b>Phone</b><span>0300-0000000</span></div>
+              </div>
+            </div>
+            <div id="f-contact"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="pg-cars" hidden>
+      <div class="ph">
+        <h1>Rent a Car</h1>
+        <p>Clean, well-maintained cars with simple daily rates</p>
+      </div>
+      <section>
+        <div class="w">
+          <div class="tabs" id="ctabs"></div>
+          <div class="deck" id="clist"></div>
+        </div>
+      </section>
+      <section class="alt" id="book">
+        <div class="w">
+          <h2>Book a Car</h2>
+          <p class="sub">Fill in your details and we will confirm by phone.</p>
+          <div id="f-book" style="max-width: 720px; margin: 0 auto"></div>
+        </div>
+      </section>
+    </div>
+
+    <div id="pg-admin" hidden></div>
+    <div class="sb">
+      <div class="w">
+        <h2>Subscribe</h2>
+        <p class="sub">Get new listings and offers in your inbox.</p>
+        <div id="f-sub"></div>
+      </div>
+    </div>
+    <footer>
+      © 2026 M S Group. All rights reserved. · <a class="adl" href="#admin" aria-label="Staff login">•</a>
+    </footer>
+    <div class="lb" id="lb" onclick="this.classList.remove('on')">
+      <img alt="" />
+    </div>
+    <script src="js/features.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>
