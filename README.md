@@ -1,33 +1,40 @@
 # M S Group Website
 
-Real estate and rent a car website. Plain HTML, CSS and JavaScript. No build step needed.
+Real estate and rent a car website, built with plain HTML, CSS and JavaScript. No build step needed.
+
+## Features
+
+- Red and black theme with a light/dark toggle
+- Home page: slideshow, About Us, Services, Gallery, Properties, Team and Contact
+- Card sliders for properties, cars and gallery photos
+- Rent a Car page with a booking form and price estimate
+- Property viewing, contact and subscribe forms with validation
+- WhatsApp buttons and a winter snowfall effect
+- Demo admin panel: dashboard, submissions, properties, cars, expenses and profile
 
 ## Run it
 
-Open `index.html` in a browser. That is all.
-
-## Admin panel
-
-Open `index.html#admin` (or click "Admin" in the footer). ID: `admin`, password: `admin`. Demo only: a static site cannot keep a password secret.
-Visitor form entries and your edits are saved in the browser you use, so test by filling a form on the public site first, then log in on the same browser.
+Open `index.html` in a browser.
 
 ## Folder structure
 
-- `index.html`: page structure (Home sections and the Rent a Car page)
-- `css/style.css`: all styling, colours are variables at the top (`--ac` is the main blue)
-- `css/features.css`: theme, hover cards, forms, popup, admin styling
-- `js/features.js`: theme toggle, WhatsApp number (`WA`), hover details, form generator and validation
-- `js/admin.js`: admin login, profit and loss dashboard, submissions, content editing, expenses
-- `js/main.js`: slideshow, filters, gallery, forms, page switching, and the property and car lists
-- `images/`: all photos
+- `index.html`: page structure
+- `css/style.css`: main styling and theme colours (variables at the top)
+- `css/features.css`: cards, forms, popup and admin styling
+- `js/features.js`: theme, card sliders, forms, WhatsApp and snowfall
+- `js/main.js`: slideshow, gallery, page switching, property and car lists
+- `js/admin.js`: admin panel
+- `images/`: photos
 
-## Things to change first
+## Customise
 
-1. Company name, address, phone and email in `index.html` (search for "M S Group", "Your office address", "0300-0000000", "info@yourcompany.com").
-2. Properties and cars: edit the `PR` and `CR` lists at the top of `js/main.js`. Each row is one card.
-3. Photos: replace files in `images/` (keep the same names) or add new ones and update the `IMG` list in `js/main.js`.
-4. Team: photos are `images/teamhead.jpg`, `teamsales.jpg` and `teamassist.jpg`. Names and roles are in the `#team` section of `index.html`.
+- Company details: edit the Contact section in `index.html`.
+- WhatsApp number: change `WA` in `js/features.js`.
+- Properties and cars: edit the `PR` and `CR` lists in `js/main.js`.
+- Photos: replace files in `images/` using the same names.
 
-## Important
+If you have used the admin panel, the browser keeps its own saved copy of properties and cars. Clear the site data to see changes made in the code.
 
-The contact, booking and subscribe forms only show a thank-you message. To receive real messages, connect them to a service such as Formspree or your own backend.
+## Limitations
+
+This is a front-end demo. Form entries and admin edits are saved only in the visitor's own browser and are not sent to any server. The admin login is not secure. A real backend is needed before using it for actual business.
